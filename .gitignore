@@ -1,0 +1,22 @@
+# Dependencias de Node.js
+node_modules/
+
+# Variables de entorno y credenciales
+.env
+.env.*
+!.env.example
+
+# Configuración del entorno de desarrollo
+.idea/
+.vscode/
+*.iml
+
+# Copias de seguridad
+resguardos_tpi/
+
+# Archivos de registro
+*.log
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db

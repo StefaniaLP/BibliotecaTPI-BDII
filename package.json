@@ -1,0 +1,25 @@
+{
+  "name": "bibliotecatpi-bdii",
+  "version": "1.0.0",
+  "description": "Sistema de gestión de biblioteca - TPI Bases de Datos II - UTN",
+  "type": "module",
+  "main": "app.js",
+  "private": true,
+  "scripts": {
+    "start": "node app.js",
+    "backup": "powershell -NoProfile -ExecutionPolicy Bypass -File backup.ps1",
+    "restore": "powershell -NoProfile -ExecutionPolicy Bypass -File restore.ps1"
+  },
+  "keywords": [
+    "mongodb",
+    "nodejs",
+    "biblioteca",
+    "nosql"
+  ],
+  "author": "Stefania Peralta",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "mongodb": "^7.9.1"
+  }
+}
