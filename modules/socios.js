@@ -115,7 +115,10 @@ export async function buscarSocio(db) {
     const dni = await leerDni();
 
     const socio = await db.collection("socios")
-        .findOne({ dni });
+        .findOne({
+            dni,
+            activo: true
+        });
 
     if (!socio) {
         console.log("Socio no encontrado.");

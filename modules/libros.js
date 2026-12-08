@@ -30,7 +30,7 @@ export async function registrarLibro(db) {
 
     const anio = await leerEntero(
         "Año de publicación: ",
-        1800,
+        1,
         new Date().getFullYear()
     );
 
@@ -85,7 +85,10 @@ export async function buscarLibro(db) {
     const isbn = await leerTextoObligatorio("ISBN: ");
 
     const libro = await db.collection("libros")
-        .findOne({ isbn });
+        .findOne({
+            isbn,
+            activo: true
+        });
 
     if (!libro) {
         console.log("Libro no encontrado.");
